@@ -1,5 +1,5 @@
 * text=auto eol=lf
-/engine/*.py -text
 *.zip binary
-*.mp4 binary
 *.png binary
+*.mp4 binary
+engine/*.py -text

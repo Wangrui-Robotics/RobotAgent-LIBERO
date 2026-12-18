@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+day32_demo_*/
+*.pem
+*.key
