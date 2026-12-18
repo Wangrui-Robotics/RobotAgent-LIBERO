@@ -1,0 +1,15 @@
+digraph agent {
+graph [bgcolor="#f3f7f9",pad=.45,nodesep=.43,ranksep=.38,fontname="Noto Sans CJK SC",fontsize=22,fontcolor="#10334a",labelloc=t,label="RobotAgent   /   双罐入篮仿真架构\n "]
+node [shape=box,style="filled,rounded",margin="0.24,0.15",fontname="Noto Sans CJK SC",fontsize=14,fillcolor=white,color="#c3d5df",fontcolor="#10334a"]
+edge [color="#507384",arrowsize=.72,fontname="Noto Sans CJK SC",fontsize=11,fontcolor="#254456"]
+a [label="Day 30-B  ·  实时文本规划\n中文指令 → Qwen3.8-Flash"]
+b [label="Day 31-C / 32  ·  固定计划\n读取已保存的十步计划"]
+c [label="计划校验与技能绑定\n检查动作、对象和顺序",fillcolor="#10334a",fontcolor="white"]
+d [label="双视角定位  ·  步骤 1\n罐盖配对、三角测量与重投影检查"]
+e [label="篮口扫描与复核  ·  步骤 2–3\n腕部相机在两个观察位采样"]
+f [label="双罐操作  ·  步骤 4–9\n番茄酱罐 → 字母汤罐\n逐罐抓取、提升复核、搬运与释放"]
+g [label="SDK 终评  ·  步骤 10\n核对 task_success 与动作记录",fillcolor="#c0f1e3"]
+h [label="停止并保留记录\n本批 3 组定位中止",fillcolor="#ffe9d3"]
+i [label="Day 31-C  ·  30 个新布局\n24 PASS   /   3 FAIL   /   3 ERROR",fillcolor="#10334a",fontcolor="white"]
+a->c;b->c;c->d;d->e [label="  定位通过"];e->f;f->g;d->h [label="  无法唯一定位"];g->i;h->i [style=dashed];{rank=same;h;e}
+}

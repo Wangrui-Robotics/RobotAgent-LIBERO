@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.pem
+*.key
+*.log
+*.zip
+!assets/plan.zip
+!assets/results.zip
+day*/
+runs/
+.vscode/
+.idea/
+.DS_Store
